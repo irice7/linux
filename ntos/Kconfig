@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: GPL-2.0-only
+config NT_PERSONALITY
+	bool "NT personality for Linux (experimental)"
+	default n
+	depends on X86_32 && !SMP
+	help
+	  Experimental implementation of the NT 4.0 SP6a kernel interface.
